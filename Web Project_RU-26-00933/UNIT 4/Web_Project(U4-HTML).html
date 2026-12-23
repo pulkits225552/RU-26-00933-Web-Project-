@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Calculator | Practical 4</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Web_Project(U4-CSS).css">
+
+    <!-- External JavaScript -->
+    <script src="Web_Project(U4-JS).js" defer></script>
+</head>
+
+<body>
+
+    <main class="calculator-container">
+
+        <div class="calculator-card">
+
+            <header class="calculator-header">
+                <span class="eyebrow">JAVASCRIPT PROJECT</span>
+                <h1>Smart Calculator</h1>
+                <p>Simple calculations. Smart experience.</p>
+            </header>
+
+            <section class="calculator-body">
+
+                <div class="input-group">
+                    <label for="num1">First Number</label>
+                    <input type="number" id="num1"
+                           placeholder="Enter first number">
+                </div>
+
+                <div class="input-group">
+                    <label for="num2">Second Number</label>
+                    <input type="number" id="num2"
+                           placeholder="Enter second number">
+                </div>
+
+                <div class="operations">
+                    <button id="add" class="operation-btn">+</button>
+                    <button id="subtract" class="operation-btn">−</button>
+                    <button id="multiply" class="operation-btn">×</button>
+                    <button id="divide" class="operation-btn">÷</button>
+                </div>
+
+                <div class="result-box">
+                    <span>CALCULATION RESULT</span>
+                    <h2 id="result">Your result will appear here</h2>
+                </div>
+
+                <button id="reset" class="reset-btn">
+                    Clear Calculator
+                </button>
+
+            </section>
+
+            <footer class="calculator-footer">
+                Designed with HTML5, CSS3 & JavaScript
+            </footer>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
